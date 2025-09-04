@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="bootstrap.css"> 
+</head>
+  <body>
+    <!--5. Travel or Tourism Website
+Use case: Promote destinations, packages, and bookings
+Pages to include:
+
+Home (destinations + offers)
+
+Package listings
+
+Package detail page
+
+Contact / Booking form
+What you’ll practice:
+
+Carousel, cards, grid, image overlays, forms-->
+
+<nav id="mainNav" class="navbar navbar-expand-md  position-absolute start-0 top-0">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light" style="font-size: 20px;" href="#"  >ATour</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+      <ul class="navbar-nav d-flex flex-row gap-4 align-items-center">
+        <li class="nav-item">
+          <a class="nav-link active fs-6" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">Destination</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-light" href="#">Tour</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">Blog</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-light" style="font-size: 14px;" href="#">Pricing</a>
+        </li>
+      </ul>
+  </div>
+   <button type="button" class="btn btn-danger btn-lg" style="font-size: 14px;">Get Started</button>
+    </nav>
+<div id="hero-section">
+    <div id="overlay"></div>
+    <div id="hero-section-text">
+        <h2>Discover the World with Us</h2>
+        <p>Explore breathtaking destinations and create unforgettable memories with our expertly crafted tours.</p>
+    <div id="hero-section-btn">
+        <button type="button" class="btn btn-danger rounded-5 px-4 py-3" id="explore-btn">Start Exploring</button>
+        <button type="button" class="btn btn-outline-danger rounded-5 px-4 py-3" id="viewTour-btn">View Tours</button>
+    </div>
+    </div>
+    <form id="BookingForm">
+  <div class="mb-4">
+    <label for="destinationName" class="form-label">Destination</label>
+   <input class="form-control form-control-md" type="text" placeholder="Where do you want to go?" id="destinationName" aria-label=".form-control-lg example">
+  </div>
+  <div>
+  <div class="mb-4">
+    <label for="checkInDate" class="form-label">Check In</label>
+    <input type="date" class="form-control" id="checkInDate">
+  </div>
+ <div class="mb-4">
+    <label for="checkOutDate" class="form-label">Check Out</label>
+    <input type="date" class="form-control" id="checkOutDate">
+  </div>
+  </div>
+   <div>
+  <div class="mb-4">
+    <label for="AdultCount" class="form-label">Adults</label>
+    <input type="number" class="form-control" id="AdultCount">
+  </div>
+ <div class="mb-4">
+    <label for="childCount" class="form-label">Children</label>
+    <input type="number" class="form-control" id="childCount">
+  </div>
+  </div>
+  <button type="submit" id="submit-btn" class="btn btn-primary">Submit</button>
+</form>
+</div>
+<div id="destinations">
+  <div id="destination-text">
+    <h3></h3>
+    <h4></h4>
+  </div>
+  <div id="destination-cards">
+    <div class="card" style="width: 18rem;">
+  <img src="kyoto.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Kyoto, Japan</h5>
+    <p class="card-text">Immerse yourself in traditional Japanese culture with beautiful temples, gardens, and historic districts.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">CULTURE</a>
+    <a href="#" class="card-link">PEACEFUL</a>
+  </div>
+  <div class="card-body">
+    <p>15 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+    <div class="card" style="width: 18rem;">
+  <img src="swiss alps.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Swiss Alps, Switzerland</h5>
+    <p class="card-text">Adventure awaits in pristine mountain landscapes with world-class skiing and hiking opportunities.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">ADVENTURE</a>
+    <a href="#" class="card-link">NATURE</a>
+  </div>
+  <div class="card-body">
+    <p>22 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+    <div class="card" style="width: 18rem;">
+  <img src="maldives.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Maldives</h5>
+    <p class="card-text">Escape to paradise with crystal-clear waters, overwater bungalows, and unparalleled luxury.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">LUXURY</a>
+    <a href="#" class="card-link">HONEYMOON</a>
+  </div>
+  <div class="card-body">
+    <p>15 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+    <div class="card" style="width: 18rem;">
+  <img src="santorini.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Santorini, Greece</h5>
+    <p class="card-text">Experience breathtaking sunsets and pristine white-washed villages overlooking the azure Aegean Sea.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">ROMANTIC</a>
+    <a href="#" class="card-link">LUXURY</a>
+  </div>
+  <div class="card-body">
+    <p>12 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+    <div class="card" style="width: 18rem;">
+  <img src="bali.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Bali, Indonesia</h5>
+    <p class="card-text">Discover tropical paradise with ancient temples, lush rice terraces, and world-class beaches.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">CULTURE</a>
+    <a href="#" class="card-link">ADVENTURE</a>
+  </div>
+  <div class="card-body">
+    <p>18 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+    <div class="card" style="width: 18rem;">
+  <img src="machu.jfif" class="card-img-top" alt="">
+  <div class="card-body">
+    <h5 class="card-title">Machu Picchu, Peru</h5>
+    <p class="card-text">Trek through ancient Incan ruins and witness one of the world's most spectacular archaeological sites.</p>
+  </div>
+  <div class="card-body">
+    <a href="#" class="card-link">ADVENTURE</a>
+    <a href="#" class="card-link">HISTORY</a>
+  </div>
+  <div class="card-body">
+    <p>8 Tours Available</p>
+    <a href="#" class="card-link">Explore ></a>
+  </div>
+</div>
+</div>
+</div>
+<div id="guidance">
+  <h2>Can't Decide Where to Go?</h2>
+  <p>Our travel experts are here to help you find the perfect destination based on your preferences, budget, and travel style.</p>
+  <div id="guidance-btns">
+    <button type="button" class="btn btn-danger rounded-5" id="view-destination-btn">View All Destinations</button>
+      <button type="button" class="btn btn-outline-danger rounded-5" id="customer-support-btn">Talk To Experts</button>
+  </div>
+</div>
+<div id="tours">
+  <div id="tour-text">
+    <h3>FEATURED TOURS</h3>
+    <h4>Check Our Featured Tours</h4>
+  </div>
+  <div class="card text-bg-dark">
+  <img src="..." class="card-img" alt="...">
+  <div class="card-img-overlay">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+    <p class="card-text"><small>Last updated 3 mins ago</small></p>
+  </div>
+</div>
+</div>
+<div id="adventure">
+  <div id="adventure-text">
+    <h2>Ready to Start Your Next Adventure?</h2>
+    <p>Discover breathtaking destinations, create unforgettable memories, and explore the world with our expertly crafted travel packages. From exotic beaches to mountain peaks, your perfect journey awaits.</p>
+    <div id="adventure-btns">
+      <button type="button" class="btn btn-light rounded-5" id="explore-destination-btn">EXPLORE DESTINATIONS</button>
+      <button type="button" class="btn btn-outline-light rounded-5" id="plan-trip-btn">PLAN YOUR TRIP</button>
+    </div>
+  </div>
+  <div id="adventure-cards">
+  <div class="card text-center mb-3" style="width: 18rem;">
+  <div class="card-body">
+    <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+    <h5 class="card-title">50+ Destinations</h5>
+    <p class="card-text">Explore amazing destinations across all continents</p>
+  </div>
+</div>
+  <div class="card text-center mb-3" style="width: 18rem;">
+  <div class="card-body">
+    <div class="card-icon"><i class="fa-solid fa-shield"></i></div>
+    <h5 class="card-title">Safe & Secure</h5>
+    <p class="card-text">Travel with confidence with our safety guarantee</p>
+  </div>
+</div>
+  <div class="card text-center mb-3" style="width: 18rem;">
+  <div class="card-body">
+    <div class="card-icon"><i class="fa-solid fa-headset"></i></div>
+    <h5 class="card-title">24/7 Support</h5>
+    <p class="card-text">Round-the-clock assistance whenever you need it</p>
+  </div>
+</div>
+  <div class="card text-center mb-3" style="width: 18rem;">
+  <div class="card-body">
+    <div class="card-icon"><i class="fa-solid fa-percent"></i></div>
+    <h5 class="card-title">Best Prices</h5>
+    <p class="card-text">Competitive rates with exclusive deals and offers</p>
+  </div>
+</div>
+  </div>
+  <div id="customer-analysis">
+    <div class="analysis">
+      <h2>15000</h2>
+      <p>Happy Travelers</p>
+    </div>
+    <div class="analysis">
+      <h2>127</h2>
+      <p>Countries Covered</p>
+    </div>
+    <div class="analysis">
+      <h2>98</h2>
+      <p>Satisfaction Rate</p>
+    </div>
+    <div class="analysis">
+      <h2>12</h2>
+      <p>Years Experience</p>
+    </div>
+  </div>
+</div>
+<footer>
+  <div id="footer-head">
+    <div class="footer-head-list">
+       <div>ATour</div>
+    <div>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Donec velit neque auctor sit amet aliquam vel ullamcorper sit amet ligula.</div>
+  <div>
+    <p>Stay Updated</p>
+  <div class="input-group mb-3">
+  <input type="text" class="form-control" placeholder="Enter your email" aria-label="enter your email" aria-describedby="button-addon2">
+  <button class="btn btn-outline-secondary" type="button" id="button-addon2"><i class="fa-solid fa-paper-plane"></i></button>
+</div>
+</div>
+    </div>
+    <div class="footer-head-list">
+      <h4>Company</h4>
+      <a href="">About</a>
+      <a href="">Careers</a>
+      <a href="">Blog</a>
+      <a href="">press</a>
+      <a href="">Contact</a>
+    </div>
+     <div class="footer-head-list">
+      <h4>Solutions</h4>
+      <a href="">Digital Startergy</a>
+      <a href="">Cloud Computing</a>
+      <a href="">Data Analytics</a>
+      <a href="">AI Solutions</a>
+      <a href="">Cybersecurity</a>
+    </div>
+    <div class="footer-head-list">
+      <h4>Get in Touch</h4>
+      <div>
+        <div class="foot-list-icon"><i class="fa-solid fa-location-dot"></i></div>
+       <div>2847 Maple Avenue
+Los Angeles, CA 90210
+United States</div>
+</div>
+      <div>
+        <div class="foot-list-icon"><i class="fa-solid fa-phone"></i></div> 
+        <div>+1 (555) 987-6543</div>
+      </div>
+       <div>
+        <div class="foot-list-icon"><i class="fa-solid fa-envelope"></i></div> 
+        <div>contact@example.com</div>
+      </div>
+      <div id="social-links">
+        <a href=""><i class="fa-brands fa-facebook"></i></a>
+        <a href=""><i class="fa-brands fa-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+        <a href=""><i class="fa-brands fa-youtube"></i></a>
+        <a href=""><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </div>
+<div id="footer-foot">
+  <div>© Copyright <strong>MyWebsite</strong> All Rights Reserved</div>
+  <div  id="footer-foot-nav">
+  <a href="">Privacy</a>
+  <a href="">Terms of Service</a>
+  <a href="">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<script src="bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
